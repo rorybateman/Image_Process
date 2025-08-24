@@ -1,0 +1,3 @@
+/home/rory/code/Image_Process/build/CMakeFiles/red_tracker.dir
+/home/rory/code/Image_Process/build/CMakeFiles/edit_cache.dir
+/home/rory/code/Image_Process/build/CMakeFiles/rebuild_cache.dir
